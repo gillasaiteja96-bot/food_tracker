@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T02:08:06.108642+05:30",
+  "updated_at": "2026-12-20T02:08:54.948493+05:30",
   "profile": {
     "height_cm": 165.0,
     "weight_kg": 77.0,
@@ -25,6 +25,21 @@
       "rating": "Moderate",
       "note": "",
       "created_at": "2026-12-20T02:07:36.866821+05:30"
+    },
+    {
+      "id": "10187778-ca8a-4061-ae9e-f1e3f1a5b92d",
+      "name": "Almonds",
+      "meal": "Other",
+      "date": "2026-12-19",
+      "quantity": 60.0,
+      "calories": 347.4,
+      "protein": 12.7,
+      "carbs": 13.0,
+      "fat": 29.9,
+      "fiber": 7.5,
+      "rating": "Healthy",
+      "note": "",
+      "created_at": "2026-12-20T02:08:54.948442+05:30"
     }
   ],
   "water": {
