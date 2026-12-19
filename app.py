@@ -936,4 +936,5 @@ with tabs[2]:
     st.subheader("Record your food")
 
     st.caption(
-        "Enter approximate nutr
+    "Enter approximate nutritional values for "
+    "the portion you actually consumed.")
