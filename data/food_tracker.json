@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": null,
+  "updated_at": "2026-12-20T01:56:56.629916+05:30",
   "profile": {
-    "height_cm": 0,
-    "weight_kg": 0,
-    "age": 0,
-    "sex": "",
-    "activity": "Lightly active",
-    "goal": "Maintain weight",
-    "diet": "Vegetarian"
+    "height_cm": 165.0,
+    "weight_kg": 77.0,
+    "age": 30,
+    "sex": "Male",
+    "activity": "Moderately active",
+    "goal": "Lose weight",
+    "diet": "Eggetarian"
   },
   "foods": [],
   "water": {},
