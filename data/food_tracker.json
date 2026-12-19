@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "updated_at": null,
+  "profile": {
+    "height_cm": 0,
+    "weight_kg": 0,
+    "age": 0,
+    "sex": "",
+    "activity": "Lightly active",
+    "goal": "Maintain weight",
+    "diet": "Vegetarian"
+  },
+  "foods": [],
+  "water": {},
+  "settings": {}
+}
